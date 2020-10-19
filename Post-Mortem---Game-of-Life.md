@@ -18,8 +18,4 @@ Det som har gått bra är det objektorienterade delen av programmet, jag försto
 Det som har gått mindre bra är att programmeringsbiten var svårare, jag har kunskap nog för att förstå den objektorienterade delen av programmet. Men det jag har svårt att förstå är hur jag ska skriven koden. Jag hann inte klart med att skriva reglerna för att jag hade svårt med att förstå hur jag skulle skriva reglerna på ett bra och smidigt sätt. Även att jag saknade motivation av mina gruppmedlemmar, jag och Gabriel gjorde det mesta. Jag måste också programmera mer och lägga ner mer tid på att förstå koden för att kunna binda ihop den objektorienterade delen med själva skrivandet av programmet.
 
 ## Sammanfattning
-* Här redovisar du dina slutsatser, erfarenheter och lärdomar. 
-* Reflektera över din produkt och dess/dina utvecklingsmöjligheter.
-* Vad kan vidareutvecklas och finns det utrymme att bygga vidare på projektet.
-
 Min slutsats är att jag förstår själva objektorienterade delen men måste träna med på att skriva och förstå kodningsbiten. Den primära utvecklingsmöjligheten för min produkt är att den behövs skrivas klart först, det enda som den saknar är reglerna för Cellerna. Jag förstod reglerna, men jag visste inte hur jag smidigt skulle skriva det i mitt program, jag saknade kunskapen för att skriva det. Det jag måste träna på tills nästa gång är själva språket Java så att jag kan konvertera mina "tankar" till kod.
